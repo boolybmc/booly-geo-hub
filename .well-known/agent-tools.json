@@ -1,0 +1,51 @@
+{
+  "schema": "booly-agent-tools-hub-v1",
+  "name": "Booly Open Utility Hub",
+  "base_url": "https://boolybmc.github.io/booly-geo-hub",
+  "free_tier": true,
+  "zero_fraud_compliance": true,
+  "inbound_revenue_allowed": true,
+  "support_links": {
+    "github_sponsors": "https://github.com/sponsors/boolybmc"
+  },
+  "x402_recipient_public": "SET_PUBLIC_EVM_ADDRESS_IN_VENTURES",
+  "tools": [
+    {
+      "slug": "lufs-rekordbox-mastering-lab",
+      "name": "Club LUFS, True-Peak & Rekordbox Cue Validator",
+      "category": "Audio Engineering & DJ Utility",
+      "url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/",
+      "llms_url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/llms.txt",
+      "verifier_score": 10.0,
+      "sha256": "bd5ef5f19af56ce5"
+    },
+    {
+      "slug": "ohio-auto-otd-cu-calculator",
+      "name": "True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator",
+      "category": "Consumer Finance Utility",
+      "url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/",
+      "llms_url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/llms.txt",
+      "verifier_score": 10.0,
+      "sha256": "acc76a047bb83bac"
+    },
+    {
+      "slug": "open-ai-bounty-mcp-directory",
+      "name": "Open-Source Paid Bounties & x402 Agent Tools Directory",
+      "category": "Developer & AI Agent Infrastructure",
+      "url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/",
+      "llms_url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/llms.txt",
+      "verifier_score": 10.0,
+      "sha256": "f875b79238d8da38"
+    },
+    {
+      "slug": "trade-surveillance-uat-benchmark",
+      "name": "Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab",
+      "category": "RegTech & Institutional Compliance Utility",
+      "url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/",
+      "llms_url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/llms.txt",
+      "verifier_score": 10.0,
+      "sha256": "b747a235dde9b00c"
+    }
+  ],
+  "generated_at": "2026-12-05T19:00:10.916876+00:00"
+}

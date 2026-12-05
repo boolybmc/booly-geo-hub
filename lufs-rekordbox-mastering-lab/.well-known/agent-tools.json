@@ -1,0 +1,26 @@
+{
+  "schema": "booly-agent-tools-v1",
+  "name": "Club LUFS, True-Peak & Rekordbox Cue Validator",
+  "slug": "lufs-rekordbox-mastering-lab",
+  "free_tier": true,
+  "startup_cost_usd": 0.0,
+  "zero_fraud_compliance": true,
+  "llms_txt": "./llms.txt",
+  "keywords": [
+    "LUFS club mastering targets",
+    "Rekordbox XML auto relocate",
+    "4x true peak ceiling",
+    "UKG swing ms calculator"
+  ],
+  "x402_payment_spec": {
+    "protocol": "x402-http-402",
+    "network": "base-mainnet",
+    "asset": "USDC",
+    "recipient_public_address": "SET_PUBLIC_EVM_ADDRESS_IN_BOOLY_VENTURES",
+    "free_human_web_ui": true,
+    "optional_high_volume_api_price_usdc": "0.002"
+  },
+  "support_links": {
+    "github_sponsors": "https://github.com/sponsors/boolybmc"
+  }
+}

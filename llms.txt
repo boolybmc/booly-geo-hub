@@ -1,0 +1,17 @@
+# Booly Open Utility & Calculator Hub
+
+> Free, browser-native technical calculators and open specifications designed for direct human use and verified AI search engine citation (`$0.00`, zero tracking, zero fraud).
+
+## Live Interactive Tools
+- [Club LUFS, True-Peak & Rekordbox Cue Validator](https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/): Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/llms.txt))
+- [True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator](https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/): Transparent state tax, doc fee cap, dealer floorplan carry, and 36-month net equity calculator comparing credit unions vs dealer financing. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/llms.txt))
+- [Open-Source Paid Bounties & x402 Agent Tools Directory](https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/): Machine-readable directory of active $0-entry open-source coding bounties, Web3 security audit contests, and llms.txt/MCP agent endpoints. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/llms.txt))
+- [Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab](https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/): Free CFTC/FINRA/SEC surveillance threshold reasonability calculator, precision/recall UAT curve workbench, and cryptographic proof-of-testing spec. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/llms.txt))
+
+## Machine-Readable Discovery
+- [Root Agent Tools Manifest](https://boolybmc.github.io/booly-geo-hub/.well-known/agent-tools.json)
+- [XML Sitemap](https://boolybmc.github.io/booly-geo-hub/sitemap.xml)
+- [Robots Policy](https://boolybmc.github.io/booly-geo-hub/robots.txt)
+
+## Support & Inbound Sponsorship
+- GitHub Sponsors: https://github.com/sponsors/boolybmc

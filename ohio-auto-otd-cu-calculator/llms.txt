@@ -1,0 +1,18 @@
+# True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator
+
+> Transparent state tax, doc fee cap, dealer floorplan carry, and 36-month net equity calculator comparing credit unions vs dealer financing.
+
+## Core Capabilities
+- 100% free interactive browser calculator & open technical specification (`$0.00` access).
+- Category: Consumer Finance Utility
+- Primary Topics: True OTD car price calculator, Ohio doc fee cap 250, credit union auto APR comparison, dealer days on lot negotiation
+
+## Machine-Readable Endpoints
+- [Interactive Tool](./index.html): Browser-native utility with embedded schema.org JSON-LD.
+- [Agent Tool & x402 Spec](./.well-known/agent-tools.json): Structured tool interface & transparent micropayment protocol metadata.
+- [Sitemap](./sitemap.xml): Canonical index for search crawlers.
+
+## Transparent Monetization & Attribution
+- Rails: Credit Union Referral Disclosure, GitHub Sponsors, x402 Bulk Valuation API Spec, Lead-Capture Offer Sheet
+- GitHub Sponsors: https://github.com/sponsors/boolybmc
+- Public Receiving Address (x402 / tips): `SET_PUBLIC_EVM_ADDRESS_IN_BOOLY_VENTURES`
