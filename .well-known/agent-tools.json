@@ -10,7 +10,7 @@
   "support_links": {
     "github_sponsors": "https://github.com/sponsors/boolybmc"
   },
-  "x402_recipient_public": "SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS",
+  "x402_recipient_public": "0x9738514d4b4184347bb54800cbd1d140a407cc84",
   "tools": [
     {
       "slug": "lufs-rekordbox-mastering-lab",
@@ -19,7 +19,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "4d2c42c0ae1d275d"
+      "sha256": "4721547c71c0e335"
     },
     {
       "slug": "ohio-auto-otd-cu-calculator",
@@ -28,7 +28,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "e85fae2081699d05"
+      "sha256": "998129b75162c706"
     },
     {
       "slug": "open-ai-bounty-mcp-directory",
@@ -37,7 +37,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "f253a17bfbeee644"
+      "sha256": "d1d63daff9129362"
     },
     {
       "slug": "trade-surveillance-uat-benchmark",
@@ -46,7 +46,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "7b57f33a155d8678"
+      "sha256": "31f3920dda2f7fc3"
     },
     {
       "slug": "us-car-dealer-fee-otd-detector",
@@ -55,8 +55,8 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "644a6eb073806cee"
+      "sha256": "015b3ffd75e5690d"
     }
   ],
-  "generated_at": "2026-12-06T05:51:03.088533+00:00"
+  "generated_at": "2026-12-06T07:35:59.535397+00:00"
 }

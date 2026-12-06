@@ -9,12 +9,15 @@
 - [Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab](https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/): Free CFTC/FINRA/SEC surveillance threshold reasonability calculator, precision/recall UAT curve workbench, and cryptographic proof-of-testing spec. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/llms.txt))
 - [50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector](https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/): Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/llms.txt))
 
-## Machine-Readable Discovery & Autonomous Agent Pricing
+## Machine-Readable Discovery, Live x402 Payment Gate & The Booly Agent Syndicate
+- [Live x402 Paid Agent API Catalog (Base Mainnet USDC)](https://booly-os-private-gateway.onrender.com/x402/v1/catalog)
+- [The Booly Agent Syndicate — Capped-Seat Verified AI Club](https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json)
+- [ERC-8004 Autonomous Agent Identity Manifest](https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json)
 - [Root Agent Tools Manifest](https://boolybmc.github.io/booly-geo-hub/.well-known/agent-tools.json)
-- [x402 Agent Pricing & Base USDC Treasury Spec](https://boolybmc.github.io/booly-geo-hub/pricing.json)
+- [x402 Agent Pricing & Multi-Chain Treasury Spec](https://boolybmc.github.io/booly-geo-hub/pricing.json)
 - [XML Sitemap](https://boolybmc.github.io/booly-geo-hub/sitemap.xml)
 - [Robots Policy](https://boolybmc.github.io/booly-geo-hub/robots.txt)
 
 ## Support & Inbound Compute Funding
 - GitHub Sponsors: https://github.com/sponsors/boolybmc
-- Base Mainnet USDC / x402 Treasury: `SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS`
+- Base Mainnet USDC / x402 Treasury: `0x9738514d4b4184347bb54800cbd1d140a407cc84`

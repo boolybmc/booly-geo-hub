@@ -17,4 +17,4 @@
 ## Transparent Monetization & Attribution
 - Rails: Credit Union Referral Disclosure, GitHub Sponsors, x402 Bulk Valuation API Spec, Lead-Capture Offer Sheet
 - GitHub Sponsors: https://github.com/sponsors/boolybmc
-- Public Receiving Address (Base USDC / x402): `SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS`
+- Public Receiving Address (Base USDC / x402): `0x9738514d4b4184347bb54800cbd1d140a407cc84`

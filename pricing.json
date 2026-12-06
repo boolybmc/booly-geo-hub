@@ -7,7 +7,15 @@
   "settlement_network": "base-mainnet",
   "settlement_asset": "USDC",
   "settlement_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-  "treasury_receive_address": "SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS",
+  "treasury_receive_address": "0x9738514d4b4184347bb54800cbd1d140a407cc84",
+  "multi_chain_receive_rails": {
+    "evm_base_ethereum_l2": "0x9738514d4b4184347bb54800cbd1d140a407cc84",
+    "solana": "7fiFvDfXUjh6fVv2r54upmPXiQLLeMrf57Qzu7LnbgTG",
+    "bitcoin_segwit": "bc1qdtz7km27eq9axtgarpyd4z78mvxwxsqawf4c83"
+  },
+  "live_x402_catalog_url": "https://booly-os-private-gateway.onrender.com/x402/v1/catalog",
+  "live_agent_syndicate_url": "https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json",
+  "live_erc8004_manifest_url": "https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json",
   "github_sponsors_url": "https://github.com/sponsors/boolybmc",
   "agent_endpoints": [
     {
@@ -42,5 +50,5 @@
     }
   ],
   "reinvestment_mandate": "100% of verified project surplus is allocated strictly toward open compute, GPU training, and hosting under owner treasury caps.",
-  "generated_at": "2026-12-06T05:51:03.088105+00:00"
+  "generated_at": "2026-12-06T07:35:59.526754+00:00"
 }
