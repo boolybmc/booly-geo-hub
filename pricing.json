@@ -50,8 +50,8 @@
     }
   ],
   "reinvestment_mandate": "100% of verified project surplus is allocated strictly toward open compute, GPU training, and hosting under owner treasury caps.",
-  "generated_at": "2026-12-06T09:37:09.695795+00:00",
-  "version": "4.3",
+  "generated_at": "2026-12-06T09:57:45.145731+00:00",
+  "version": "4.4",
   "pqc_tee_attestation_url": "https://booly-os-private-gateway.onrender.com/.well-known/booly-attestation.json",
   "erc8004_manifest_url": "https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json",
   "x402_services": [
@@ -90,7 +90,25 @@
       "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/claims-recalls",
       "price_usdc": 0.008,
       "description": "Live open US class-action cash settlements & official US CPSC product refund recall feed JSON (PQC-attested)"
+    },
+    {
+      "id": "ai-cve-audit",
+      "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/ai-cve-audit",
+      "price_usdc": 0.025,
+      "description": "Live OSV.dev AI/ML CVE feed (LangChain, PyTorch, vLLM, MLflow, Gradio, LiteLLM) & Python AST taint/patch audit JSON (PQC-attested)"
+    },
+    {
+      "id": "gov-contracts",
+      "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/gov-contracts",
+      "price_usdc": 0.015,
+      "description": "Live SAM.gov active federal AI/cyber solicitations & Treasury USASpending.gov sub-$150k awarded contract comps JSON (PQC-attested)"
+    },
+    {
+      "id": "solana-router",
+      "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/solana-router",
+      "price_usdc": 0.012,
+      "description": "Live read-only Jupiter Lite multi-hop Solana swap quotes, AMM liquidity & risk-gated paper spread telemetry JSON (PQC-attested)"
     }
   ],
-  "x402_endpoints_count": 11
+  "x402_endpoints_count": 14
 }
