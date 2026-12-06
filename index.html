@@ -3,14 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Booly Open Utility Hub — Free Interactive Calculators &amp; AI-Ready Tools</title>
-  <meta name="description" content="Free browser-native interactive tools for audio engineering LUFS/Rekordbox, transparent Ohio/US auto OTD financing, trade surveillance UAT benchmarking, and open-source bounties." />
+  <title>Booly Open Labs — Free Interactive Calculators &amp; AI-Ready Open Utilities</title>
+  <meta name="description" content="Free browser-native interactive tools by Booly Open Labs: 50-state car dealer doc fee OTD auditor, audio LUFS/Rekordbox lab, trade surveillance UAT benchmark, and open-source bounty directory." />
   <link rel="alternate" type="text/markdown" href="./llms.txt" title="LLM-Ready Index" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Booly Open Utility & GEO Engineering Hub",
-  "description": "Free interactive browser-native calculators for club audio mastering, transparent auto OTD financing, trade surveillance UAT benchmarking, and open-source bounties.",
+  "name": "Booly Open Labs \u2014 Open Engineering & Consumer Utility Hub",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Booly Open Labs"
+  },
+  "description": "Free interactive browser-native calculators for 50-state car dealer OTD auditing, club audio LUFS/Rekordbox mastering, trade surveillance UAT benchmarking, and open-source bounties.",
   "url": "https://boolybmc.github.io/booly-geo-hub/",
   "isAccessibleForFree": true,
   "hasPart": [
@@ -37,43 +41,54 @@
       "name": "Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab",
       "url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/",
       "applicationCategory": "RegTech & Institutional Compliance Utility"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector",
+      "url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/",
+      "applicationCategory": "Consumer Auto Intelligence Utility"
     }
   ]
 }</script>
   <style>
-    :root { --bg:#080d1a; --card:#111a30; --border:#233258; --text:#eaf1fb; --muted:#9fb0d0; --accent:#5eead4; --link:#7dd3fc; }
+    :root { --bg:#090d16; --card:#111827; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --accent:#10b981; --accent-soft:rgba(16,185,129,.12); --link:#38bdf8; }
     * { box-sizing:border-box; }
-    body { font-family:system-ui,-apple-system,sans-serif; background:radial-gradient(circle at top,#132145 0%,var(--bg) 60%); color:var(--text); max-width:980px; margin:0 auto; padding:32px 18px 60px; line-height:1.55; }
-    .pill { display:inline-block; padding:5px 12px; border-radius:999px; background:#14284e; border:1px solid #2b4a80; color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.03em; }
-    h1 { font-size:clamp(28px,4vw,40px); margin:14px 0 8px; letter-spacing:-.02em; }
-    .lead { color:var(--muted); max-width:740px; margin:0 0 26px; font-size:16px; }
+    body { font-family:Inter,system-ui,-apple-system,sans-serif; background:radial-gradient(circle at top,#111d36 0%,var(--bg) 55%); color:var(--text); max-width:1060px; margin:0 auto; padding:36px 20px 64px; line-height:1.55; }
+    .pill { display:inline-flex; align-items:center; gap:8px; padding:6px 13px; border-radius:999px; background:var(--accent-soft); border:1px solid rgba(16,185,129,.35); color:#34d399; font-size:12px; font-weight:700; letter-spacing:.03em; }
+    h1 { font-size:clamp(28px,4vw,42px); margin:16px 0 10px; letter-spacing:-.025em; }
+    .lead { color:var(--muted); max-width:780px; margin:0 0 28px; font-size:16px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:10px; }
-    .cat { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--accent); }
-    .card h2 { margin:0; font-size:19px; line-height:1.3; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:10px; transition:border-color .15s ease,transform .15s ease; }
+    .card:hover { border-color:rgba(16,185,129,.55); transform:translateY(-2px); }
+    .cat { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:#34d399; }
+    .card h2 { margin:0; font-size:18px; line-height:1.35; }
     .card h2 a { color:var(--text); text-decoration:none; }
-    .card h2 a:hover { color:var(--link); }
+    .card h2 a:hover { color:#34d399; }
     .card p { margin:0; color:var(--muted); font-size:14px; flex:1; }
-    .links { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:6px; }
-    .btn { display:inline-block; padding:8px 14px; border-radius:10px; background:#164e63; color:#ecfeff; text-decoration:none; font-size:13px; font-weight:600; }
-    .btn:hover { background:#0e7490; }
-    .sub { color:var(--link); font-size:12px; text-decoration:none; }
+    .links { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:8px; }
+    .btn { display:inline-block; padding:9px 15px; border-radius:10px; background:var(--accent); color:#04120c; text-decoration:none; font-size:13px; font-weight:700; }
+    .btn:hover { background:#34d399; }
+    .sub { color:var(--link); font-size:12px; text-decoration:none; font-weight:500; }
     .sub:hover { text-decoration:underline; }
-    footer { margin-top:28px; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; font-size:13px; color:var(--muted); }
+    .rail-box { margin-top:26px; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 22px; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+    .rail-box h3 { margin:0 0 6px; font-size:14px; color:#f8fafc; }
+    .rail-box p { margin:0; font-size:13px; color:var(--muted); }
+    code { background:#090d16; border:1px solid #1e293b; padding:3px 7px; border-radius:6px; font-size:12px; color:#34d399; word-break:break-all; }
+    footer { margin-top:20px; font-size:12.5px; color:var(--muted); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
     footer a { color:var(--link); }
   </style>
 </head>
 <body>
-  <span class="pill">$0.00 Open Engineering Utilities · GEO + llms.txt + x402 Spec</span>
-  <h1>Booly Open Utility &amp; Calculator Hub</h1>
-  <p class="lead">Fast, zero-tracking, browser-native interactive calculators &amp; open technical benchmarks with machine-readable <code>/llms.txt</code> and <code>schema.org</code> endpoints for developers, audio engineers, compliance teams, and AI search engines.</p>
+  <span class="pill">Booly Open Labs · $0.00 Open Engineering Utilities · GEO + llms.txt + x402</span>
+  <h1>Booly Open Labs — Open Utility &amp; Calculator Hub</h1>
+  <p class="lead">Fast, zero-tracking, browser-native interactive tools &amp; open technical benchmarks with machine-readable <code>/llms.txt</code>, <code>/pricing.json</code>, and <code>schema.org</code> endpoints for humans and AI search engines.</p>
   <main class="grid">
     <article class="card">
       <div class="cat">Audio Engineering & DJ Utility</div>
       <h2><a href="./lufs-rekordbox-mastering-lab/">Club LUFS, True-Peak & Rekordbox Cue Validator</a></h2>
       <p>Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers.</p>
       <div class="links">
-        <a class="btn" href="./lufs-rekordbox-mastering-lab/">Open Interactive Tool &rarr;</a>
+        <a class="btn" href="./lufs-rekordbox-mastering-lab/">Launch Calculator &rarr;</a>
         <a class="sub" href="./lufs-rekordbox-mastering-lab/llms.txt">llms.txt</a>
         <a class="sub" href="./lufs-rekordbox-mastering-lab/.well-known/agent-tools.json">agent-tools.json</a>
       </div>
@@ -82,7 +97,7 @@
       <h2><a href="./ohio-auto-otd-cu-calculator/">True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator</a></h2>
       <p>Transparent state tax, doc fee cap, dealer floorplan carry, and 36-month net equity calculator comparing credit unions vs dealer financing.</p>
       <div class="links">
-        <a class="btn" href="./ohio-auto-otd-cu-calculator/">Open Interactive Tool &rarr;</a>
+        <a class="btn" href="./ohio-auto-otd-cu-calculator/">Launch Calculator &rarr;</a>
         <a class="sub" href="./ohio-auto-otd-cu-calculator/llms.txt">llms.txt</a>
         <a class="sub" href="./ohio-auto-otd-cu-calculator/.well-known/agent-tools.json">agent-tools.json</a>
       </div>
@@ -91,7 +106,7 @@
       <h2><a href="./open-ai-bounty-mcp-directory/">Open-Source Paid Bounties & x402 Agent Tools Directory</a></h2>
       <p>Machine-readable directory of active $0-entry open-source coding bounties, Web3 security audit contests, and llms.txt/MCP agent endpoints.</p>
       <div class="links">
-        <a class="btn" href="./open-ai-bounty-mcp-directory/">Open Interactive Tool &rarr;</a>
+        <a class="btn" href="./open-ai-bounty-mcp-directory/">Launch Calculator &rarr;</a>
         <a class="sub" href="./open-ai-bounty-mcp-directory/llms.txt">llms.txt</a>
         <a class="sub" href="./open-ai-bounty-mcp-directory/.well-known/agent-tools.json">agent-tools.json</a>
       </div>
@@ -100,22 +115,43 @@
       <h2><a href="./trade-surveillance-uat-benchmark/">Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab</a></h2>
       <p>Free CFTC/FINRA/SEC surveillance threshold reasonability calculator, precision/recall UAT curve workbench, and cryptographic proof-of-testing spec.</p>
       <div class="links">
-        <a class="btn" href="./trade-surveillance-uat-benchmark/">Open Interactive Tool &rarr;</a>
+        <a class="btn" href="./trade-surveillance-uat-benchmark/">Launch Calculator &rarr;</a>
         <a class="sub" href="./trade-surveillance-uat-benchmark/llms.txt">llms.txt</a>
         <a class="sub" href="./trade-surveillance-uat-benchmark/.well-known/agent-tools.json">agent-tools.json</a>
       </div>
+    </article><article class="card">
+      <div class="cat">Consumer Auto Intelligence Utility</div>
+      <h2><a href="./us-car-dealer-fee-otd-detector/">50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector</a></h2>
+      <p>Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.</p>
+      <div class="links">
+        <a class="btn" href="./us-car-dealer-fee-otd-detector/">Launch Calculator &rarr;</a>
+        <a class="sub" href="./us-car-dealer-fee-otd-detector/llms.txt">llms.txt</a>
+        <a class="sub" href="./us-car-dealer-fee-otd-detector/.well-known/agent-tools.json">agent-tools.json</a>
+      </div>
     </article>
   </main>
+  <section class="rail-box">
+    <div>
+      <h3>Fund Open Compute (Self-Sustaining Treasury)</h3>
+      <p>All 5 web tools are 100% free with zero ads and zero trackers. Inbound sponsorships and autonomous agent x402 API calls directly fund open GPU &amp; cloud compute.</p>
+      <p style="margin-top:10px;"><a class="btn" href="https://github.com/sponsors/boolybmc" rel="noopener noreferrer">Sponsor Booly Open Labs on GitHub &rarr;</a></p>
+    </div>
+    <div>
+      <h3>Autonomous Agent x402 / Base USDC Rail</h3>
+      <p>AI agents calling bulk verification endpoints can inspect <a href="./pricing.json">/pricing.json</a> or settle tips directly on Base Mainnet (USDC):</p>
+      <p style="margin-top:8px;"><code>SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS</code></p>
+    </div>
+  </section>
   <footer>
-    <strong>Machine-Readable Discovery:</strong>
-    <a href="./llms.txt">/llms.txt</a> ·
-    <a href="./.well-known/agent-tools.json">/.well-known/agent-tools.json</a> ·
-    <a href="./sitemap.xml">/sitemap.xml</a> ·
-    <a href="./robots.txt">/robots.txt</a>
-    <br /><br />
-    <strong>Support Open Tools (Inbound Sponsor Rail):</strong>
-    <a href="https://github.com/sponsors/boolybmc" rel="noopener noreferrer">https://github.com/sponsors/boolybmc</a> ·
-    Zero ads, zero trackers, zero paywalls.
+    <div>
+      <strong>Machine-Readable Discovery:</strong>
+      <a href="./llms.txt">/llms.txt</a> ·
+      <a href="./pricing.json">/pricing.json</a> ·
+      <a href="./.well-known/agent-tools.json">/.well-known/agent-tools.json</a> ·
+      <a href="./sitemap.xml">/sitemap.xml</a> ·
+      <a href="./robots.txt">/robots.txt</a>
+    </div>
+    <div>Published pseudonymously by <strong>Booly Open Labs</strong> · Zero PII · Zero Ads</div>
   </footer>
 </body>
 </html>

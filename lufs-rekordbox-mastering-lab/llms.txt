@@ -1,18 +1,20 @@
-# Club LUFS, True-Peak & Rekordbox Cue Validator
+# Club LUFS, True-Peak & Rekordbox Cue Validator (Booly Open Labs)
 
 > Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers.
 
 ## Core Capabilities
 - 100% free interactive browser calculator & open technical specification (`$0.00` access).
+- Publisher: Booly Open Labs (pseudonymous open engineering collective)
 - Category: Audio Engineering & DJ Utility
 - Primary Topics: LUFS club mastering targets, Rekordbox XML auto relocate, 4x true peak ceiling, UKG swing ms calculator
 
 ## Machine-Readable Endpoints
 - [Interactive Tool](./index.html): Browser-native utility with embedded schema.org JSON-LD.
 - [Agent Tool & x402 Spec](./.well-known/agent-tools.json): Structured tool interface & transparent micropayment protocol metadata.
+- [Hub Pricing & x402 Manifest](../pricing.json): Autonomous Base Mainnet USDC & sponsor rails.
 - [Sitemap](./sitemap.xml): Canonical index for search crawlers.
 
 ## Transparent Monetization & Attribution
 - Rails: GitHub Sponsors, Public Crypto Tip (EVM/Solana), x402 Pay-Per-API Verification Spec, Plugin Affiliate Disclosure
 - GitHub Sponsors: https://github.com/sponsors/boolybmc
-- Public Receiving Address (x402 / tips): `SET_PUBLIC_EVM_ADDRESS_IN_BOOLY_VENTURES`
+- Public Receiving Address (Base USDC / x402): `SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS`

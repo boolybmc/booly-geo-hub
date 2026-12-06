@@ -1,0 +1,26 @@
+{
+  "schema": "booly-agent-tools-v1",
+  "name": "50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector",
+  "slug": "us-car-dealer-fee-otd-detector",
+  "free_tier": true,
+  "startup_cost_usd": 0.0,
+  "zero_fraud_compliance": true,
+  "llms_txt": "./llms.txt",
+  "keywords": [
+    "car dealer doc fee cap by state",
+    "Ohio 250 doc fee cap",
+    "out the door car quote audit",
+    "remove dealer add-on fees negotiation"
+  ],
+  "x402_payment_spec": {
+    "protocol": "x402-http-402",
+    "network": "base-mainnet",
+    "asset": "USDC",
+    "recipient_public_address": "SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS",
+    "free_human_web_ui": true,
+    "optional_high_volume_api_price_usdc": "0.002"
+  },
+  "support_links": {
+    "github_sponsors": "https://github.com/sponsors/boolybmc"
+  }
+}

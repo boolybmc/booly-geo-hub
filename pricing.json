@@ -1,0 +1,46 @@
+{
+  "schema": "booly-open-labs-x402-pricing-v1",
+  "publisher": "Booly Open Labs",
+  "pseudonymous_zero_pii": true,
+  "human_browser_tools_price_usd": 0.0,
+  "protocol": "x402-http-402",
+  "settlement_network": "base-mainnet",
+  "settlement_asset": "USDC",
+  "settlement_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "treasury_receive_address": "SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS",
+  "github_sponsors_url": "https://github.com/sponsors/boolybmc",
+  "agent_endpoints": [
+    {
+      "slug": "lufs-rekordbox-mastering-lab",
+      "name": "Club LUFS, True-Peak & Rekordbox Cue Validator",
+      "url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/",
+      "x402_bulk_call_usdc": "0.002"
+    },
+    {
+      "slug": "ohio-auto-otd-cu-calculator",
+      "name": "True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator",
+      "url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/",
+      "x402_bulk_call_usdc": "0.002"
+    },
+    {
+      "slug": "open-ai-bounty-mcp-directory",
+      "name": "Open-Source Paid Bounties & x402 Agent Tools Directory",
+      "url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/",
+      "x402_bulk_call_usdc": "0.002"
+    },
+    {
+      "slug": "trade-surveillance-uat-benchmark",
+      "name": "Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab",
+      "url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/",
+      "x402_bulk_call_usdc": "0.002"
+    },
+    {
+      "slug": "us-car-dealer-fee-otd-detector",
+      "name": "50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector",
+      "url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/",
+      "x402_bulk_call_usdc": "0.002"
+    }
+  ],
+  "reinvestment_mandate": "100% of verified project surplus is allocated strictly toward open compute, GPU training, and hosting under owner treasury caps.",
+  "generated_at": "2026-12-06T05:51:03.088105+00:00"
+}

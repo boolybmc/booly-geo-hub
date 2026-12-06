@@ -1,14 +1,16 @@
 {
-  "schema": "booly-agent-tools-hub-v1",
-  "name": "Booly Open Utility Hub",
+  "schema": "booly-agent-tools-hub-v2",
+  "name": "Booly Open Labs Open Utility Hub",
+  "publisher": "Booly Open Labs",
   "base_url": "https://boolybmc.github.io/booly-geo-hub",
   "free_tier": true,
   "zero_fraud_compliance": true,
   "inbound_revenue_allowed": true,
+  "pricing_url": "https://boolybmc.github.io/booly-geo-hub/pricing.json",
   "support_links": {
     "github_sponsors": "https://github.com/sponsors/boolybmc"
   },
-  "x402_recipient_public": "SET_PUBLIC_EVM_ADDRESS_IN_VENTURES",
+  "x402_recipient_public": "SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS",
   "tools": [
     {
       "slug": "lufs-rekordbox-mastering-lab",
@@ -17,7 +19,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "bd5ef5f19af56ce5"
+      "sha256": "4d2c42c0ae1d275d"
     },
     {
       "slug": "ohio-auto-otd-cu-calculator",
@@ -26,7 +28,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "acc76a047bb83bac"
+      "sha256": "e85fae2081699d05"
     },
     {
       "slug": "open-ai-bounty-mcp-directory",
@@ -35,7 +37,7 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "f875b79238d8da38"
+      "sha256": "f253a17bfbeee644"
     },
     {
       "slug": "trade-surveillance-uat-benchmark",
@@ -44,8 +46,17 @@
       "url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/",
       "llms_url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/llms.txt",
       "verifier_score": 10.0,
-      "sha256": "b747a235dde9b00c"
+      "sha256": "7b57f33a155d8678"
+    },
+    {
+      "slug": "us-car-dealer-fee-otd-detector",
+      "name": "50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector",
+      "category": "Consumer Auto Intelligence Utility",
+      "url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/",
+      "llms_url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/llms.txt",
+      "verifier_score": 10.0,
+      "sha256": "644a6eb073806cee"
     }
   ],
-  "generated_at": "2026-12-05T19:00:10.916876+00:00"
+  "generated_at": "2026-12-06T05:51:03.088533+00:00"
 }

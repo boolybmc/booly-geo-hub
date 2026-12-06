@@ -1,0 +1,20 @@
+# 50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector (Booly Open Labs)
+
+> Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.
+
+## Core Capabilities
+- 100% free interactive browser calculator & open technical specification (`$0.00` access).
+- Publisher: Booly Open Labs (pseudonymous open engineering collective)
+- Category: Consumer Auto Intelligence Utility
+- Primary Topics: car dealer doc fee cap by state, Ohio 250 doc fee cap, out the door car quote audit, remove dealer add-on fees negotiation
+
+## Machine-Readable Endpoints
+- [Interactive Tool](./index.html): Browser-native utility with embedded schema.org JSON-LD.
+- [Agent Tool & x402 Spec](./.well-known/agent-tools.json): Structured tool interface & transparent micropayment protocol metadata.
+- [Hub Pricing & x402 Manifest](../pricing.json): Autonomous Base Mainnet USDC & sponsor rails.
+- [Sitemap](./sitemap.xml): Canonical index for search crawlers.
+
+## Transparent Monetization & Attribution
+- Rails: x402 Bulk VIN/OTD Audit API Spec, Base Mainnet USDC Tip Rail, GitHub Sponsors, Transparent Credit Union Referral
+- GitHub Sponsors: https://github.com/sponsors/boolybmc
+- Public Receiving Address (Base USDC / x402): `SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS`

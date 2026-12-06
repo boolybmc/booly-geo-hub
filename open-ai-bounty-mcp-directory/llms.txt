@@ -1,18 +1,20 @@
-# Open-Source Paid Bounties & x402 Agent Tools Directory
+# Open-Source Paid Bounties & x402 Agent Tools Directory (Booly Open Labs)
 
 > Machine-readable directory of active $0-entry open-source coding bounties, Web3 security audit contests, and llms.txt/MCP agent endpoints.
 
 ## Core Capabilities
 - 100% free interactive browser calculator & open technical specification (`$0.00` access).
+- Publisher: Booly Open Labs (pseudonymous open engineering collective)
 - Category: Developer & AI Agent Infrastructure
 - Primary Topics: open source coding bounties, llms.txt directory, x402 micropayment API, Web3 security audit contests
 
 ## Machine-Readable Endpoints
 - [Interactive Tool](./index.html): Browser-native utility with embedded schema.org JSON-LD.
 - [Agent Tool & x402 Spec](./.well-known/agent-tools.json): Structured tool interface & transparent micropayment protocol metadata.
+- [Hub Pricing & x402 Manifest](../pricing.json): Autonomous Base Mainnet USDC & sponsor rails.
 - [Sitemap](./sitemap.xml): Canonical index for search crawlers.
 
 ## Transparent Monetization & Attribution
 - Rails: x402 Pay-Per-Query API Spec, GitHub Sponsors, Public USDC/ETH Tip Address, Featured OSS Listing
 - GitHub Sponsors: https://github.com/sponsors/boolybmc
-- Public Receiving Address (x402 / tips): `SET_PUBLIC_EVM_ADDRESS_IN_BOOLY_VENTURES`
+- Public Receiving Address (Base USDC / x402): `SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS`

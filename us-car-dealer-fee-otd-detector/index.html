@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector — Booly Open Labs</title>
+  <meta name="description" content="Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons." />
+  <meta name="keywords" content="car dealer doc fee cap by state, Ohio 250 doc fee cap, out the door car quote audit, remove dealer add-on fees negotiation" />
+  <link rel="alternate" type="text/markdown" href="./llms.txt" title="LLM-Ready Summary" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector",
+      "applicationCategory": "Consumer Auto Intelligence Utility",
+      "operatingSystem": "Web Browser",
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@type": "Organization",
+        "name": "Booly Open Labs"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.",
+      "keywords": "car dealer doc fee cap by state, Ohio 250 doc fee cap, out the door car quote audit, remove dealer add-on fees negotiation"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is 50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Published by Booly Open Labs as a 100% free browser-native tool with zero signup, zero cookies, and zero paywall. Optional x402 API automation and open-source sponsorship sustain compute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can AI agents query this resource cleanly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Read /llms.txt for concise markdown citations or /.well-known/agent-tools.json for machine-readable schema and x402 endpoint metadata."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    body{font-family:Inter,system-ui,-apple-system,sans-serif;background:#090d16;color:#f1f5f9;max-width:900px;margin:0 auto;padding:30px 18px 56px;line-height:1.55}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+    .badge{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#34d399;font-size:12px;font-weight:700}
+    .back{color:#94a3b8;text-decoration:none;font-size:13px;font-weight:600}
+    .back:hover{color:#34d399}
+    .card{background:#111827;border:1px solid #1e293b;border-radius:16px;padding:22px;margin:18px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+    label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;color:#cbd5e1}
+    input,select{width:100%;padding:10px 11px;border-radius:10px;border:1px solid #334155;background:#090d16;color:#f8fafc;box-sizing:border-box;font-size:14px}
+    .res{margin-top:16px;padding:14px;border-radius:12px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#6ee7b7;font-weight:700;font-size:14px}
+    a{color:#38bdf8}
+    code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <span class="badge">Booly Open Labs · $0.00 Open Utility · GEO + llms.txt + x402</span>
+    <a class="back" href="../">&larr; All Open Labs Tools</a>
+  </div>
+  <h1>50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector</h1>
+  <p style="color:#94a3b8">Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.</p>
+  
+        <section class="card">
+          <h2>Interactive 50-State Dealer Doc Fee Cap &amp; Junk-Fee OTD Auditor</h2>
+          <div class="grid">
+            <label>Buyer State
+              <select id="st">
+                <option value="OH|250|6.5">Ohio (Statutory Cap: $250)</option>
+                <option value="CA|85|8.25">California (Statutory Cap: $85)</option>
+                <option value="NY|175|8.0">New York (Statutory Cap: $175)</option>
+                <option value="TX|225|6.25">Texas (Cap w/o notice: $225)</option>
+                <option value="PA|464|6.0">Pennsylvania (Online Cap: $464)</option>
+                <option value="MI|260|6.0">Michigan (Statutory Cap: $260)</option>
+                <option value="IL|358|7.25">Illinois (Statutory Cap: $358)</option>
+                <option value="IN|245|7.0">Indiana (Statutory Cap: $245)</option>
+                <option value="MN|275|6.88">Minnesota (Statutory Cap: $275)</option>
+                <option value="FL|9999|6.0">Florida (Uncapped — Watch $999+ Fees!)</option>
+                <option value="GA|9999|7.0">Georgia (Uncapped — Watch $799+ Fees!)</option>
+                <option value="NC|9999|3.0">North Carolina (Uncapped — Avg $699)</option>
+              </select>
+            </label>
+            <label>Vehicle Asking Price ($) <input id="ap" type="number" value="23800"></label>
+            <label>Quoted Dealer Doc Fee ($) <input id="df" type="number" value="495"></label>
+            <label>Mandatory Add-Ons ($)<input id="ao" type="number" value="1495" title="Nitrogen, VIN etch, paint/fabric, LoJack, market adjustment"></label>
+          </div>
+          <p id="out" class="res"></p>
+          <p id="script" style="font-size:13px;color:#9fb0d0;margin-top:8px;"></p>
+          <script>
+            function calc(){
+              const parts=(document.getElementById('st').value||'OH|250|6.5').split('|');
+              const st=parts[0], cap=parseFloat(parts[1]), tax=parseFloat(parts[2])/100;
+              const ap=Math.max(1000,parseFloat(document.getElementById('ap').value)||23800);
+              const df=Math.max(0,parseFloat(document.getElementById('df').value)||0);
+              const ao=Math.max(0,parseFloat(document.getElementById('ao').value)||0);
+              const legalDoc=cap<5000?Math.min(df,cap):Math.min(df,350);
+              const docOver=Math.max(0,df-legalDoc);
+              const junkTotal=docOver+ao;
+              const quotedOtd=(ap+df+ao)*(1+tax)+45;
+              const fairOtd=(ap+legalDoc)*(1+tax)+45;
+              const save=Math.max(0,quotedOtd-fairOtd);
+              const capTxt=cap<5000?`$${cap} statutory cap`:'NO statutory cap (target <= $350)';
+              document.getElementById('out').textContent=
+                `${st} Rule: ${capTxt} · Quoted OTD: $${quotedOtd.toFixed(0)} vs Fair OTD: $${fairOtd.toFixed(0)} · Junk/Overcharge Detected: $${junkTotal.toFixed(0)} (Total Tax-Adjusted Savings: $${save.toFixed(0)})`;
+              document.getElementById('script').textContent= save>0
+                ? `Copy-Paste Negotiation Counter: "I am a ready buyer with credit-union pre-approval. Please remove the $${ao.toFixed(0)} dealer add-ons and adjust the doc fee to $${legalDoc.toFixed(0)} so our signed Out-The-Door total is $${fairOtd.toFixed(0)} — I can sign today."`
+                : 'Clean quote! Zero illegal doc-fee overage or forced add-ons detected.';
+            }
+            ['st','ap','df','ao'].forEach(i=>document.getElementById(i).addEventListener('input',calc)); calc();
+          </script>
+        </section>
+  <section class="card">
+    <h2>AI Agent &amp; Search Engine Discovery Endpoints</h2>
+    <ul>
+      <li><a href="./llms.txt">/llms.txt</a> — Concise markdown index for ChatGPT Search, Perplexity, Claude &amp; Gemini citations.</li>
+      <li><a href="./.well-known/agent-tools.json">/.well-known/agent-tools.json</a> — Machine-readable tool &amp; x402 micropayment specification.</li>
+      <li><a href="../pricing.json">/pricing.json</a> — Autonomous agent x402 &amp; sponsor funding specification.</li>
+      <li><a href="./sitemap.xml">/sitemap.xml</a> &amp; <a href="./robots.txt">/robots.txt</a> — Full search crawler indexing rules.</li>
+    </ul>
+  </section>
+  <footer class="card" style="font-size:13px;color:#94a3b8">
+    <strong style="color:#f1f5f9">Published by Booly Open Labs (Zero Ads · Zero Trackers · Zero Personal Data)</strong><br />
+    Fund Open Compute &amp; Free Tools:
+    <a href="https://github.com/sponsors/boolybmc" rel="noopener noreferrer">GitHub Sponsors</a> ·
+    Base Mainnet USDC / x402 Receive Rail: <code>SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS</code>
+  </footer>
+</body>
+</html>

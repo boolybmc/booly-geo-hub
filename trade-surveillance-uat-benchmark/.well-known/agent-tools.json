@@ -16,7 +16,7 @@
     "protocol": "x402-http-402",
     "network": "base-mainnet",
     "asset": "USDC",
-    "recipient_public_address": "SET_PUBLIC_EVM_ADDRESS_IN_BOOLY_VENTURES",
+    "recipient_public_address": "SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS",
     "free_human_web_ui": true,
     "optional_high_volume_api_price_usdc": "0.002"
   },

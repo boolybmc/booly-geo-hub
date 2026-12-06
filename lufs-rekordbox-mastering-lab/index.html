@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Club LUFS, True-Peak & Rekordbox Cue Validator — Free Interactive Reference &amp; Tool</title>
+  <title>Club LUFS, True-Peak & Rekordbox Cue Validator — Booly Open Labs</title>
   <meta name="description" content="Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers." />
   <meta name="keywords" content="LUFS club mastering targets, Rekordbox XML auto relocate, 4x true peak ceiling, UKG swing ms calculator" />
   <link rel="alternate" type="text/markdown" href="./llms.txt" title="LLM-Ready Summary" />
@@ -16,6 +16,10 @@
       "applicationCategory": "Audio Engineering & DJ Utility",
       "operatingSystem": "Web Browser",
       "isAccessibleForFree": true,
+      "publisher": {
+        "@type": "Organization",
+        "name": "Booly Open Labs"
+      },
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -32,7 +36,7 @@
           "name": "Is Club LUFS, True-Peak & Rekordbox Cue Validator free to use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The browser tool and public reference guide are 100% free with zero signup or paywall. Optional API/x402 automation and sponsor support keep development sustainable."
+            "text": "Yes. Published by Booly Open Labs as a 100% free browser-native tool with zero signup, zero cookies, and zero paywall. Optional x402 API automation and open-source sponsorship sustain compute."
           }
         },
         {
@@ -48,19 +52,27 @@
   ]
 }</script>
   <style>
-    body{font-family:system-ui,-apple-system,sans-serif;background:#0b1020;color:#e6edf7;max-width:860px;margin:0 auto;padding:28px 18px;line-height:1.55}
-    .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#162447;color:#5eead4;font-size:12px;font-weight:600}
-    .card{background:#121a30;border:1px solid #243256;border-radius:14px;padding:20px;margin:18px 0}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-    input{width:100%;padding:8px;margin-top:4px;border-radius:8px;border:1px solid #334570;background:#0b1020;color:#fff;box-sizing:border-box}
-    .res{margin-top:14px;padding:12px;border-radius:10px;background:#0d2a2d;color:#6ee7b7;font-weight:600}
-    a{color:#7dd3fc}
+    body{font-family:Inter,system-ui,-apple-system,sans-serif;background:#090d16;color:#f1f5f9;max-width:900px;margin:0 auto;padding:30px 18px 56px;line-height:1.55}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+    .badge{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#34d399;font-size:12px;font-weight:700}
+    .back{color:#94a3b8;text-decoration:none;font-size:13px;font-weight:600}
+    .back:hover{color:#34d399}
+    .card{background:#111827;border:1px solid #1e293b;border-radius:16px;padding:22px;margin:18px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+    label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;color:#cbd5e1}
+    input,select{width:100%;padding:10px 11px;border-radius:10px;border:1px solid #334155;background:#090d16;color:#f8fafc;box-sizing:border-box;font-size:14px}
+    .res{margin-top:16px;padding:14px;border-radius:12px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#6ee7b7;font-weight:700;font-size:14px}
+    a{color:#38bdf8}
+    code{background:#0f172a;padding:2px 6px;border-radius:6px;font-size:12px}
   </style>
 </head>
 <body>
-  <span class="badge">$0.00 Open Utility · GEO + llms.txt + x402 Ready</span>
+  <div class="top">
+    <span class="badge">Booly Open Labs · $0.00 Open Utility · GEO + llms.txt + x402</span>
+    <a class="back" href="../">&larr; All Open Labs Tools</a>
+  </div>
   <h1>Club LUFS, True-Peak & Rekordbox Cue Validator</h1>
-  <p>Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers.</p>
+  <p style="color:#94a3b8">Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers.</p>
   
         <section class="card">
           <h2>Interactive BPM, 16th-Note Swing &amp; Bar Duration Calculator</h2>
@@ -86,13 +98,15 @@
     <ul>
       <li><a href="./llms.txt">/llms.txt</a> — Concise markdown index for ChatGPT Search, Perplexity, Claude &amp; Gemini citations.</li>
       <li><a href="./.well-known/agent-tools.json">/.well-known/agent-tools.json</a> — Machine-readable tool &amp; x402 micropayment specification.</li>
+      <li><a href="../pricing.json">/pricing.json</a> — Autonomous agent x402 &amp; sponsor funding specification.</li>
       <li><a href="./sitemap.xml">/sitemap.xml</a> &amp; <a href="./robots.txt">/robots.txt</a> — Full search crawler indexing rules.</li>
     </ul>
   </section>
-  <footer class="card">
-    <strong>Transparent Support &amp; Value-Add Rails:</strong>
-    GitHub Sponsors: <a href="https://github.com/sponsors/boolybmc">https://github.com/sponsors/boolybmc</a> ·
-    Public x402 / Tip Address: <code>SET_PUBLIC_EVM_ADDRESS_IN_BOOLY_VENTURES</code>
+  <footer class="card" style="font-size:13px;color:#94a3b8">
+    <strong style="color:#f1f5f9">Published by Booly Open Labs (Zero Ads · Zero Trackers · Zero Personal Data)</strong><br />
+    Fund Open Compute &amp; Free Tools:
+    <a href="https://github.com/sponsors/boolybmc" rel="noopener noreferrer">GitHub Sponsors</a> ·
+    Base Mainnet USDC / x402 Receive Rail: <code>SET_PUBLIC_BASE_USDC_TREASURY_IN_BOOLY_OS</code>
   </footer>
 </body>
 </html>
