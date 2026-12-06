@@ -50,8 +50,8 @@
     }
   ],
   "reinvestment_mandate": "100% of verified project surplus is allocated strictly toward open compute, GPU training, and hosting under owner treasury caps.",
-  "generated_at": "2026-12-06T07:35:59.526754+00:00",
-  "version": "4.1",
+  "generated_at": "2026-12-06T09:17:45.848416+00:00",
+  "version": "4.2",
   "pqc_tee_attestation_url": "https://booly-os-private-gateway.onrender.com/.well-known/booly-attestation.json",
   "erc8004_manifest_url": "https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json",
   "x402_services": [
@@ -66,6 +66,13 @@
       "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/security-audit",
       "price_usdc": 0.015,
       "description": "Autonomous Blue-Team prompt-injection & 12-rule Solidity static vulnerability audit JSON (PQC-attested)"
+    },
+    {
+      "id": "price-glitches",
+      "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/price-glitches",
+      "price_usdc": 0.008,
+      "description": "Live retail price mistakes, high-value resale flips, around-the-house steals & $0.00 stealth/alpha frontier AI models JSON (PQC-attested)"
     }
-  ]
+  ],
+  "x402_endpoints_count": 8
 }
