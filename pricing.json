@@ -50,5 +50,22 @@
     }
   ],
   "reinvestment_mandate": "100% of verified project surplus is allocated strictly toward open compute, GPU training, and hosting under owner treasury caps.",
-  "generated_at": "2026-12-06T07:35:59.526754+00:00"
+  "generated_at": "2026-12-06T07:35:59.526754+00:00",
+  "version": "4.1",
+  "pqc_tee_attestation_url": "https://booly-os-private-gateway.onrender.com/.well-known/booly-attestation.json",
+  "erc8004_manifest_url": "https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json",
+  "x402_services": [
+    {
+      "id": "prediction-arb",
+      "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/prediction-arb",
+      "price_usdc": 0.01,
+      "description": "BoolyX live Polymarket + Kalshi + Manifold Dutch-book spread & Kelly radar JSON (PQC-attested)"
+    },
+    {
+      "id": "security-audit",
+      "endpoint": "https://booly-os-private-gateway.onrender.com/x402/v1/security-audit",
+      "price_usdc": 0.015,
+      "description": "Autonomous Blue-Team prompt-injection & 12-rule Solidity static vulnerability audit JSON (PQC-attested)"
+    }
+  ]
 }
