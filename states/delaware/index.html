@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delaware (DE) Car Dealer Doc Fee Cap &amp; Out-The-Door (OTD) Calculator | Booly Open Labs</title>
+<meta name="description" content="Free Delaware car dealer doc fee limit (Uncapped (Avg ~$425)) and out-the-door (OTD) junk-fee calculator with 4.25% base vehicle tax math.">
+<link rel="canonical" href="https://boolybmc.github.io/booly-geo-hub/states/delaware/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the maximum car dealer documentation fee in Delaware?", "acceptedAnswer": {"@type": "Answer", "text": "Delaware (DE): Uncapped (Avg ~$425). No state sales tax; 4.25% motor vehicle document fee charged by DMV."}}, {"@type": "Question", "name": "What is the base state vehicle sales tax rate in Delaware?", "acceptedAnswer": {"@type": "Answer", "text": "The base statewide vehicle tax in Delaware is 4.25% (local county/city levies may apply)."}}]}</script>
+<style>
+:root{--bg:#0b0f17;--card:#121826;--bd:#233046;--txt:#e6edf7;--mut:#94a3b8;--acc:#10b981;--gold:#f5c666;--err:#f43f5e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:24px 18px 64px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(16,185,129,.14);color:var(--acc);border:1px solid rgba(16,185,129,.35)}
+.pill.gold{background:rgba(245,198,102,.14);color:var(--gold);border-color:rgba(245,198,102,.35)}
+label{display:block;font-size:12px;color:var(--mut);margin-bottom:4px}
+input{width:100%;padding:10px;border-radius:9px;border:1px solid var(--bd);background:#0b1120;color:var(--txt);font-size:15px}
+.kpi{background:#0b1120;border:1px solid var(--bd);border-radius:10px;padding:12px}
+.kpi .v{font-size:22px;font-weight:700;margin-top:3px}
+.mut{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--bd)}
+.states-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:6px;font-size:13px}
+.cta{background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(56,189,248,.10));border:1px solid rgba(16,185,129,.35)}
+code{background:#0b1120;padding:2px 6px;border-radius:5px;font-size:12px}
+</style></head><body><div class="wrap">
+<div style="margin-bottom:10px"><a href="https://boolybmc.github.io/booly-geo-hub/">Booly Open Labs</a> / <a href="https://boolybmc.github.io/booly-geo-hub/states/">50-State Auto OTD Caps</a> / Delaware</div>
+<h1 style="margin:6px 0 8px">Delaware (DE) Car Dealer Doc Fee Cap &amp; OTD Calculator</h1>
+<div style="margin-bottom:16px"><span class="pill">Uncapped (Avg ~$425)</span> <span class="pill gold">Base Vehicle Tax: 4.25%</span></div>
+
+<div class="card">
+  <div style="font-weight:600;margin-bottom:6px">Delaware Statutory Rule Summary</div>
+  <p style="margin:0 0 8px">No state sales tax; 4.25% motor vehicle document fee charged by DMV.</p>
+  <div class="mut">Live JSON API for agents: <code>GET https://booly-os-private-gateway.onrender.com/x402/v1/auto-otd?state=DE&amp;asking_price=24000&amp;doc_fee=425&amp;addons=1200</code></div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0;font-size:18px">Interactive Delaware Out-The-Door (OTD) Junk-Fee Auditor</h2>
+  <div class="grid" style="margin-bottom:14px">
+    <div><label>Vehicle Asking Price ($)</label><input id="ask" type="number" value="25000" oninput="calc()"></div>
+    <div><label>Dealer Quoted Doc Fee ($)</label><input id="doc" type="number" value="425" oninput="calc()"></div>
+    <div><label>Dealer Add-Ons / Nitrogen / Paint ($)</label><input id="add" type="number" value="1495" oninput="calc()"></div>
+    <div><label>Total Local+State Tax Rate (%)</label><input id="tax" type="number" step="0.05" value="4.25" oninput="calc()"></div>
+  </div>
+  <div class="grid">
+    <div class="kpi"><div class="mut">Dealer Quoted OTD</div><div class="v" id="qotd" style="color:var(--err)">—</div></div>
+    <div class="kpi"><div class="mut">Fair Legal-Cap OTD</div><div class="v" id="fotd" style="color:var(--acc)">—</div></div>
+    <div class="kpi"><div class="mut">Junk Overcharge Saved</div><div class="v" id="save" style="color:var(--gold)">—</div></div>
+  </div>
+</div>
+
+
+<div class="card cta">
+  <div style="font-weight:700;margin-bottom:6px">Free for Humans · Machine-Readable API &amp; Hosted MCP for Developers &amp; AI Agents</div>
+  <div class="mut" style="margin-bottom:10px">
+    All Booly Open Labs browser calculators &amp; public-data trackers are 100% free with zero ads and zero paywalls.
+    Developers &amp; autonomous agents can query live JSON feeds programmatically with zero API keys via
+    <a href="https://www.x402scan.com/server/66d5ad95-c2b2-4f43-9909-16e5c446ce4f" target="_blank" rel="noopener">x402scan (14 live Base USDC endpoints)</a>
+    or connect directly to our hosted Streamable HTTP MCP endpoint <code>https://booly-os-private-gateway.onrender.com/mcp</code>.
+    Python devs: add our zero-dependency CI security scanner <a href="https://github.com/boolybmc/booly-ai-security-gate" target="_blank" rel="noopener">boolybmc/booly-ai-security-gate@v1</a>.
+  </div>
+  <div class="mut" style="font-size:12px">
+    Open-data support rails (optional tips · receive-only): Base/ETH USDC <code>0x9738514d4b4184347bb54800cbd1d140a407cc84</code> ·
+    Solana <code>7fiFvDfXUjh6fVv2r54upmPXiQLLeMrf57Qzu7LnbgTG</code> ·
+    <a href="https://boolybmc.github.io/booly-geo-hub/">← All Booly Open Labs Tools</a> · <a href="https://boolybmc.github.io/booly-geo-hub/feed.xml">Atom RSS Feed</a>
+  </div>
+</div>
+
+
+<div class="card">
+  <div style="font-weight:600;margin-bottom:10px">All 50 US State Dealer Doc-Fee Cap Calculators</div>
+  <div class="states-grid"><a href="https://boolybmc.github.io/booly-geo-hub/states/alabama/">Alabama (AL)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/alaska/">Alaska (AK)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/arizona/">Arizona (AZ)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/arkansas/">Arkansas (AR)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/california/">California (CA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/colorado/">Colorado (CO)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/connecticut/">Connecticut (CT)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/delaware/">Delaware (DE)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/florida/">Florida (FL)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/georgia/">Georgia (GA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/hawaii/">Hawaii (HI)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/idaho/">Idaho (ID)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/illinois/">Illinois (IL)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/indiana/">Indiana (IN)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/iowa/">Iowa (IA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/kansas/">Kansas (KS)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/kentucky/">Kentucky (KY)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/louisiana/">Louisiana (LA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/maine/">Maine (ME)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/maryland/">Maryland (MD)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/massachusetts/">Massachusetts (MA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/michigan/">Michigan (MI)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/minnesota/">Minnesota (MN)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/mississippi/">Mississippi (MS)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/missouri/">Missouri (MO)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/montana/">Montana (MT)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/nebraska/">Nebraska (NE)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/nevada/">Nevada (NV)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/new-hampshire/">New Hampshire (NH)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/new-jersey/">New Jersey (NJ)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/new-mexico/">New Mexico (NM)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/new-york/">New York (NY)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/north-carolina/">North Carolina (NC)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/north-dakota/">North Dakota (ND)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/ohio/">Ohio (OH)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/oklahoma/">Oklahoma (OK)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/oregon/">Oregon (OR)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/pennsylvania/">Pennsylvania (PA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/rhode-island/">Rhode Island (RI)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/south-carolina/">South Carolina (SC)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/south-dakota/">South Dakota (SD)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/tennessee/">Tennessee (TN)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/texas/">Texas (TX)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/utah/">Utah (UT)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/vermont/">Vermont (VT)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/virginia/">Virginia (VA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/washington/">Washington (WA)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/west-virginia/">West Virginia (WV)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/wisconsin/">Wisconsin (WI)</a><a href="https://boolybmc.github.io/booly-geo-hub/states/wyoming/">Wyoming (WY)</a></div>
+</div>
+</div>
+<script>
+const CAP = 350.0;
+function calc() {
+  const ask = Math.max(0, Number(document.getElementById('ask').value) || 0);
+  const doc = Math.max(0, Number(document.getElementById('doc').value) || 0);
+  const add = Math.max(0, Number(document.getElementById('add').value) || 0);
+  const tax = Math.max(0, Number(document.getElementById('tax').value) || 0) / 100;
+  const legalDoc = Math.min(doc, CAP);
+  const q = (ask + doc + add) * (1 + tax) + 45;
+  const f = (ask + legalDoc) * (1 + tax) + 45;
+  const fmt = n => '$' + n.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+  document.getElementById('qotd').textContent = fmt(q);
+  document.getElementById('fotd').textContent = fmt(f);
+  document.getElementById('save').textContent = fmt(Math.max(0, q - f));
+}
+calc();
+</script></body></html>

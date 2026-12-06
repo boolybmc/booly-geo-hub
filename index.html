@@ -1,159 +1,56 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Booly Open Labs — Free Interactive Calculators &amp; AI-Ready Open Utilities</title>
-  <meta name="description" content="Free browser-native interactive tools by Booly Open Labs: 50-state car dealer doc fee OTD auditor, audio LUFS/Rekordbox lab, trade surveillance UAT benchmark, and open-source bounty directory." />
-  <link rel="alternate" type="text/markdown" href="./llms.txt" title="LLM-Ready Index" />
-  <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Booly Open Labs \u2014 Open Engineering & Consumer Utility Hub",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Booly Open Labs"
-  },
-  "description": "Free interactive browser-native calculators for 50-state car dealer OTD auditing, club audio LUFS/Rekordbox mastering, trade surveillance UAT benchmarking, and open-source bounties.",
-  "url": "https://boolybmc.github.io/booly-geo-hub/",
-  "isAccessibleForFree": true,
-  "hasPart": [
-    {
-      "@type": "WebApplication",
-      "name": "Club LUFS, True-Peak & Rekordbox Cue Validator",
-      "url": "https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/",
-      "applicationCategory": "Audio Engineering & DJ Utility"
-    },
-    {
-      "@type": "WebApplication",
-      "name": "True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator",
-      "url": "https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/",
-      "applicationCategory": "Consumer Finance Utility"
-    },
-    {
-      "@type": "WebApplication",
-      "name": "Open-Source Paid Bounties & x402 Agent Tools Directory",
-      "url": "https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/",
-      "applicationCategory": "Developer & AI Agent Infrastructure"
-    },
-    {
-      "@type": "WebApplication",
-      "name": "Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab",
-      "url": "https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/",
-      "applicationCategory": "RegTech & Institutional Compliance Utility"
-    },
-    {
-      "@type": "WebApplication",
-      "name": "50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector",
-      "url": "https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/",
-      "applicationCategory": "Consumer Auto Intelligence Utility"
-    }
-  ]
-}</script>
-  <style>
-    :root { --bg:#090d16; --card:#111827; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --accent:#10b981; --accent-soft:rgba(16,185,129,.12); --link:#38bdf8; }
-    * { box-sizing:border-box; }
-    body { font-family:Inter,system-ui,-apple-system,sans-serif; background:radial-gradient(circle at top,#111d36 0%,var(--bg) 55%); color:var(--text); max-width:1060px; margin:0 auto; padding:36px 20px 64px; line-height:1.55; }
-    .pill { display:inline-flex; align-items:center; gap:8px; padding:6px 13px; border-radius:999px; background:var(--accent-soft); border:1px solid rgba(16,185,129,.35); color:#34d399; font-size:12px; font-weight:700; letter-spacing:.03em; }
-    h1 { font-size:clamp(28px,4vw,42px); margin:16px 0 10px; letter-spacing:-.025em; }
-    .lead { color:var(--muted); max-width:780px; margin:0 0 28px; font-size:16px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:10px; transition:border-color .15s ease,transform .15s ease; }
-    .card:hover { border-color:rgba(16,185,129,.55); transform:translateY(-2px); }
-    .cat { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:#34d399; }
-    .card h2 { margin:0; font-size:18px; line-height:1.35; }
-    .card h2 a { color:var(--text); text-decoration:none; }
-    .card h2 a:hover { color:#34d399; }
-    .card p { margin:0; color:var(--muted); font-size:14px; flex:1; }
-    .links { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:8px; }
-    .btn { display:inline-block; padding:9px 15px; border-radius:10px; background:var(--accent); color:#04120c; text-decoration:none; font-size:13px; font-weight:700; }
-    .btn:hover { background:#34d399; }
-    .sub { color:var(--link); font-size:12px; text-decoration:none; font-weight:500; }
-    .sub:hover { text-decoration:underline; }
-    .rail-box { margin-top:26px; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 22px; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
-    .rail-box h3 { margin:0 0 6px; font-size:14px; color:#f8fafc; }
-    .rail-box p { margin:0; font-size:13px; color:var(--muted); }
-    code { background:#090d16; border:1px solid #1e293b; padding:3px 7px; border-radius:6px; font-size:12px; color:#34d399; word-break:break-all; }
-    footer { margin-top:20px; font-size:12.5px; color:var(--muted); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
-    footer a { color:var(--link); }
-  </style>
-</head>
-<body>
-  <span class="pill">Booly Open Labs · $0.00 Open Engineering Utilities · GEO + llms.txt + x402</span>
-  <h1>Booly Open Labs — Open Utility &amp; Calculator Hub</h1>
-  <p class="lead">Fast, zero-tracking, browser-native interactive tools &amp; open technical benchmarks with machine-readable <code>/llms.txt</code>, <code>/pricing.json</code>, and <code>schema.org</code> endpoints for humans and AI search engines.</p>
-  <main class="grid">
-    <article class="card">
-      <div class="cat">Audio Engineering & DJ Utility</div>
-      <h2><a href="./lufs-rekordbox-mastering-lab/">Club LUFS, True-Peak & Rekordbox Cue Validator</a></h2>
-      <p>Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers.</p>
-      <div class="links">
-        <a class="btn" href="./lufs-rekordbox-mastering-lab/">Launch Calculator &rarr;</a>
-        <a class="sub" href="./lufs-rekordbox-mastering-lab/llms.txt">llms.txt</a>
-        <a class="sub" href="./lufs-rekordbox-mastering-lab/.well-known/agent-tools.json">agent-tools.json</a>
-      </div>
-    </article><article class="card">
-      <div class="cat">Consumer Finance Utility</div>
-      <h2><a href="./ohio-auto-otd-cu-calculator/">True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator</a></h2>
-      <p>Transparent state tax, doc fee cap, dealer floorplan carry, and 36-month net equity calculator comparing credit unions vs dealer financing.</p>
-      <div class="links">
-        <a class="btn" href="./ohio-auto-otd-cu-calculator/">Launch Calculator &rarr;</a>
-        <a class="sub" href="./ohio-auto-otd-cu-calculator/llms.txt">llms.txt</a>
-        <a class="sub" href="./ohio-auto-otd-cu-calculator/.well-known/agent-tools.json">agent-tools.json</a>
-      </div>
-    </article><article class="card">
-      <div class="cat">Developer & AI Agent Infrastructure</div>
-      <h2><a href="./open-ai-bounty-mcp-directory/">Open-Source Paid Bounties & x402 Agent Tools Directory</a></h2>
-      <p>Machine-readable directory of active $0-entry open-source coding bounties, Web3 security audit contests, and llms.txt/MCP agent endpoints.</p>
-      <div class="links">
-        <a class="btn" href="./open-ai-bounty-mcp-directory/">Launch Calculator &rarr;</a>
-        <a class="sub" href="./open-ai-bounty-mcp-directory/llms.txt">llms.txt</a>
-        <a class="sub" href="./open-ai-bounty-mcp-directory/.well-known/agent-tools.json">agent-tools.json</a>
-      </div>
-    </article><article class="card">
-      <div class="cat">RegTech & Institutional Compliance Utility</div>
-      <h2><a href="./trade-surveillance-uat-benchmark/">Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab</a></h2>
-      <p>Free CFTC/FINRA/SEC surveillance threshold reasonability calculator, precision/recall UAT curve workbench, and cryptographic proof-of-testing spec.</p>
-      <div class="links">
-        <a class="btn" href="./trade-surveillance-uat-benchmark/">Launch Calculator &rarr;</a>
-        <a class="sub" href="./trade-surveillance-uat-benchmark/llms.txt">llms.txt</a>
-        <a class="sub" href="./trade-surveillance-uat-benchmark/.well-known/agent-tools.json">agent-tools.json</a>
-      </div>
-    </article><article class="card">
-      <div class="cat">Consumer Auto Intelligence Utility</div>
-      <h2><a href="./us-car-dealer-fee-otd-detector/">50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector</a></h2>
-      <p>Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.</p>
-      <div class="links">
-        <a class="btn" href="./us-car-dealer-fee-otd-detector/">Launch Calculator &rarr;</a>
-        <a class="sub" href="./us-car-dealer-fee-otd-detector/llms.txt">llms.txt</a>
-        <a class="sub" href="./us-car-dealer-fee-otd-detector/.well-known/agent-tools.json">agent-tools.json</a>
-      </div>
-    </article>
-  </main>
-  <section class="rail-box">
-    <div>
-      <h3>Fund Open Compute (Self-Sustaining Treasury)</h3>
-      <p>All 5 web tools are 100% free with zero ads and zero trackers. Inbound sponsorships and autonomous agent x402 API calls directly fund open GPU &amp; cloud compute.</p>
-      <p style="margin-top:10px;"><a class="btn" href="https://github.com/sponsors/boolybmc" rel="noopener noreferrer">Sponsor Booly Open Labs on GitHub &rarr;</a></p>
-    </div>
-    <div>
-      <h3>Autonomous Agent x402 / Multi-Chain Treasury Rails</h3>
-      <p>AI agents calling paid intelligence endpoints (<a href="https://booly-os-private-gateway.onrender.com/x402/v1/catalog" rel="noopener">x402 Catalog</a> · <a href="https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json" rel="noopener">Agent Syndicate</a>) settle directly on-chain (zero middlemen):</p>
-      <p style="margin-top:8px;"><strong>Base / ETH (USDC):</strong> <code>0x9738514d4b4184347bb54800cbd1d140a407cc84</code></p>
-      <p style="margin-top:5px;"><strong>Solana:</strong> <code>7fiFvDfXUjh6fVv2r54upmPXiQLLeMrf57Qzu7LnbgTG</code></p>
-      <p style="margin-top:5px;"><strong>Bitcoin (BTC):</strong> <code>bc1qdtz7km27eq9axtgarpyd4z78mvxwxsqawf4c83</code></p>
-    </div>
-  </section>
-  <footer>
-    <div>
-      <strong>Machine-Readable Discovery:</strong>
-      <a href="./llms.txt">/llms.txt</a> ·
-      <a href="./pricing.json">/pricing.json</a> ·
-      <a href="./.well-known/agent-tools.json">/.well-known/agent-tools.json</a> ·
-      <a href="https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json">Agent Syndicate</a> ·
-      <a href="./sitemap.xml">/sitemap.xml</a>
-    </div>
-    <div>Published pseudonymously by <strong>Booly Open Labs</strong> · Zero PII · Zero Ads</div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Booly Open Labs — Free Public Calculators, Consumer Trackers, Developer CI &amp; x402 APIs</title>
+<meta name="description" content="Free zero-ad public tools: 50-state car dealer doc-fee cap calculators, live class-action cash settlements, US CPSC refund recalls, AI/ML CVE tracker, Rekordbox LUFS lab, and hosted x402 MCP oracles.">
+<link rel="canonical" href="https://boolybmc.github.io/booly-geo-hub/">
+<link rel="alternate" type="application/atom+xml" title="Booly Open Labs Live Public Feed" href="https://boolybmc.github.io/booly-geo-hub/feed.xml">
+<style>
+:root{--bg:#0b0f17;--card:#121826;--bd:#233046;--txt:#e6edf7;--mut:#94a3b8;--acc:#10b981;--gold:#f5c666;--err:#f43f5e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:24px 18px 64px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(16,185,129,.14);color:var(--acc);border:1px solid rgba(16,185,129,.35)}
+.pill.gold{background:rgba(245,198,102,.14);color:var(--gold);border-color:rgba(245,198,102,.35)}
+label{display:block;font-size:12px;color:var(--mut);margin-bottom:4px}
+input{width:100%;padding:10px;border-radius:9px;border:1px solid var(--bd);background:#0b1120;color:var(--txt);font-size:15px}
+.kpi{background:#0b1120;border:1px solid var(--bd);border-radius:10px;padding:12px}
+.kpi .v{font-size:22px;font-weight:700;margin-top:3px}
+.mut{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--bd)}
+.states-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:6px;font-size:13px}
+.cta{background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(56,189,248,.10));border:1px solid rgba(16,185,129,.35)}
+code{background:#0b1120;padding:2px 6px;border-radius:5px;font-size:12px}
+</style></head><body><div class="wrap">
+<div style="margin-bottom:8px"><span class="pill">100% FREE FOR HUMANS</span> <span class="pill gold">ZERO ADS · ZERO TRACKING</span></div>
+<h1 style="margin:6px 0 10px">Booly Open Labs — Open Public Data, Calculators &amp; Agent Oracles</h1>
+<p class="mut">Updated 2026-12-06T17:26:04Z · Built for everyday consumers, software engineers, DJs/producers, and autonomous AI agents.</p>
+
+<div class="grid" style="margin-bottom:16px">
+  <div class="card" style="margin:0"><h3 style="margin-top:0"><a href="https://boolybmc.github.io/booly-geo-hub/states/">50-State Car Dealer Doc-Fee Caps</a></h3><div class="mut">Individual OTD tax &amp; junk-fee calculators for all 50 US states (OH $250, CA $85, NY $175, TX $225 &amp; more).</div></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0"><a href="https://boolybmc.github.io/booly-geo-hub/live/class-action-settlements/">Open Class-Action Cash Claims</a></h3><div class="mut">Live open US class-action settlements with No-Proof-of-Purchase payouts highlighted.</div></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0"><a href="https://boolybmc.github.io/booly-geo-hub/live/cpsc-recalls/">US CPSC Full-Refund Recalls</a></h3><div class="mut">Official Consumer Product Safety Commission refund recall tracker.</div></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0"><a href="https://boolybmc.github.io/booly-geo-hub/live/ai-security-cves/">AI/ML Python CVE Tracker</a></h3><div class="mut">Live Google OSV.dev advisories across PyTorch, LangChain, vLLM, LiteLLM, Gradio &amp; MLflow.</div></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0"><a href="https://github.com/boolybmc/booly-ai-security-gate" target="_blank" rel="noopener">GitHub Action: AI Security Gate</a></h3><div class="mut">Zero-dependency Python AST &amp; OSV.dev CI scanner (<code>uses: boolybmc/booly-ai-security-gate@v1</code>).</div></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0"><a href="https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/">Club LUFS &amp; Rekordbox XML Lab</a></h3><div class="mut">Free browser mastering loudness, true-peak &amp; Rekordbox cue validator for DJs &amp; producers.</div></div>
+</div>
+
+
+<div class="card cta">
+  <div style="font-weight:700;margin-bottom:6px">Free for Humans · Machine-Readable API &amp; Hosted MCP for Developers &amp; AI Agents</div>
+  <div class="mut" style="margin-bottom:10px">
+    All Booly Open Labs browser calculators &amp; public-data trackers are 100% free with zero ads and zero paywalls.
+    Developers &amp; autonomous agents can query live JSON feeds programmatically with zero API keys via
+    <a href="https://www.x402scan.com/server/66d5ad95-c2b2-4f43-9909-16e5c446ce4f" target="_blank" rel="noopener">x402scan (14 live Base USDC endpoints)</a>
+    or connect directly to our hosted Streamable HTTP MCP endpoint <code>https://booly-os-private-gateway.onrender.com/mcp</code>.
+    Python devs: add our zero-dependency CI security scanner <a href="https://github.com/boolybmc/booly-ai-security-gate" target="_blank" rel="noopener">boolybmc/booly-ai-security-gate@v1</a>.
+  </div>
+  <div class="mut" style="font-size:12px">
+    Open-data support rails (optional tips · receive-only): Base/ETH USDC <code>0x9738514d4b4184347bb54800cbd1d140a407cc84</code> ·
+    Solana <code>7fiFvDfXUjh6fVv2r54upmPXiQLLeMrf57Qzu7LnbgTG</code> ·
+    <a href="https://boolybmc.github.io/booly-geo-hub/">← All Booly Open Labs Tools</a> · <a href="https://boolybmc.github.io/booly-geo-hub/feed.xml">Atom RSS Feed</a>
+  </div>
+</div>
+
+</div></body></html>
