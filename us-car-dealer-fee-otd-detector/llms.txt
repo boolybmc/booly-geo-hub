@@ -1,6 +1,6 @@
 # 50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector (Booly Open Labs)
 
-> Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.
+> Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $398 (2026), CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons.
 
 ## Core Capabilities
 - 100% free interactive browser calculator & open technical specification (`$0.00` access).
