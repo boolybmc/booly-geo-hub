@@ -15,7 +15,7 @@
 - [Booly Syndicate MCP Bridge](https://github.com/boolybmc/booly-syndicate-mcp): Zero-dependency Python stdio MCP client.
 
 ## Live Paid Machine-to-Machine APIs & Hosted Streamable HTTP MCP (Base Mainnet USDC · x402 v2)
-- Hosted Streamable HTTP MCP (zero accounts, zero API keys): https://booly-os-private-gateway.onrender.com/mcp
+- Hosted Streamable HTTP MCP (zero accounts, zero API keys): https://booly-os-gateway-production.up.railway.app/mcp
 - Verified x402scan Server Listing (14/14 live endpoints): https://www.x402scan.com/server/66d5ad95-c2b2-4f43-9909-16e5c446ce4f
-- OpenAPI 3.1.0 Spec: https://booly-os-private-gateway.onrender.com/openapi.json
-- Well-Known x402 Discovery: https://booly-os-private-gateway.onrender.com/.well-known/x402
+- OpenAPI 3.1.0 Spec: https://booly-os-gateway-production.up.railway.app/openapi.json
+- Well-Known x402 Discovery: https://booly-os-gateway-production.up.railway.app/.well-known/x402
