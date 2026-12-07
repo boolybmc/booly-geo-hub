@@ -25,3 +25,12 @@
 - Public Storefront (Cards + Crypto): https://booly-os-gateway-production.up.railway.app/store
 - GitHub Sponsors: https://github.com/sponsors/boolybmc
 - Base Mainnet USDC / x402 Treasury: `0x9738514d4b4184347bb54800cbd1d140a407cc84`
+
+- [Free MCP Tool-Poisoning & Rug-Pull Firewall](https://boolybmc.github.io/booly-geo-hub/mcp-tool-poisoning-firewall/): Scan MCP tool schemas for hidden prompt injections & exfiltration.
+- [US Federal FAR 13.201 Sub-$10k Micro-Purchase Radar](https://boolybmc.github.io/booly-geo-hub/federal-micro-purchase-radar/): Guide & live oracle for no-bid federal micro-purchases and SAM.gov AI RFPs.
+
+## Live Paid APIs & Hosted MCP (Railway Production)
+- Storefront & Free Live Playground: https://booly-os-gateway-production.up.railway.app/store
+- Hosted Streamable HTTP /mcp (19 tools): https://booly-os-gateway-production.up.railway.app/mcp
+- x402scan Verified Listing (17/17 APIs): https://www.x402scan.com/server/58f09bf8-2b79-4009-b216-f9b3ad6691af
+- Machine Discovery: https://booly-os-gateway-production.up.railway.app/llms.txt · https://booly-os-gateway-production.up.railway.app/.well-known/agent.json
