@@ -1,21 +1,27 @@
-# Booly Open Labs — Public Consumer Calculators, Developer CI & x402 Agent Oracles
+# Booly Open Labs — Open Utility & Calculator Hub
 
-> Free, zero-ad, browser-native calculators & live public-data trackers for consumers, developers, DJs, and AI search engines.
+> Free, browser-native technical calculators and open specifications published by Booly Open Labs for direct human use and verified AI search engine citation (`$0.00`, zero tracking, zero ads).
 
-## Free Open-Web Tools & Live Data Pages (57 Indexed URLs)
-- [50-State Car Dealer Doc-Fee Caps & OTD Calculators](https://boolybmc.github.io/booly-geo-hub/states/): Individual interactive out-the-door junk-fee calculators for all 50 US states.
-- [Live Open US Class-Action Cash Settlements](https://boolybmc.github.io/booly-geo-hub/live/class-action-settlements/): Open US cash claims with no-proof-of-purchase highlighted.
-- [Live Official US CPSC Full-Refund Recalls](https://boolybmc.github.io/booly-geo-hub/live/cpsc-recalls/): Live Consumer Product Safety Commission refund recalls.
-- [Live AI/ML Python Supply-Chain CVE Tracker](https://boolybmc.github.io/booly-geo-hub/live/ai-security-cves/): Google OSV.dev vulnerabilities across PyTorch, LangChain, vLLM, LiteLLM, Gradio, MLflow.
-- [Club LUFS & Rekordbox XML Mastering Lab](https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/): Free audio mastering loudness & Rekordbox XML cue validator.
-- [Sitemap XML](https://boolybmc.github.io/booly-geo-hub/sitemap.xml) · [Atom RSS Feed](https://boolybmc.github.io/booly-geo-hub/feed.xml)
+## Live Interactive Tools (5)
+- [Club LUFS, True-Peak & Rekordbox Cue Validator](https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/): Free browser-native loudness target reference, BPM/beatgrid math, and Rekordbox XML cue relocation verifier for club DJs & producers. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/lufs-rekordbox-mastering-lab/llms.txt))
+- [True Out-The-Door (OTD) Auto Loan & Credit Union APR Calculator](https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/): Transparent state tax, doc fee cap, dealer floorplan carry, and 36-month net equity calculator comparing credit unions vs dealer financing. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/ohio-auto-otd-cu-calculator/llms.txt))
+- [Open-Source Paid Bounties & x402 Agent Tools Directory](https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/): Machine-readable directory of active $0-entry open-source coding bounties, Web3 security audit contests, and llms.txt/MCP agent endpoints. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/open-ai-bounty-mcp-directory/llms.txt))
+- [Open Trade Surveillance Control-Testing (UAT) & Market-Abuse Benchmark Lab](https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/): Free CFTC/FINRA/SEC surveillance threshold reasonability calculator, precision/recall UAT curve workbench, and cryptographic proof-of-testing spec. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/trade-surveillance-uat-benchmark/llms.txt))
+- [50-State Car Dealer Doc Fee Cap & Junk-Fee OTD Detector](https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/): Instantly audit any car dealer out-the-door quote against state statutory doc-fee caps (OH $250, CA $85, NY $175, TX $225, FL uncapped) and strip illegal or inflated junk add-ons. ([llms.txt](https://boolybmc.github.io/booly-geo-hub/us-car-dealer-fee-otd-detector/llms.txt))
 
-## Open-Source Developer Tools
-- [Booly AI Security Gate (GitHub Action @v1)](https://github.com/boolybmc/booly-ai-security-gate): Zero-dependency Python AST + OSV.dev CI scanner.
-- [Booly Syndicate MCP Bridge](https://github.com/boolybmc/booly-syndicate-mcp): Zero-dependency Python stdio MCP client.
+## Public Storefront (Card / Apple Pay + Crypto), Live x402 APIs & Autonomous Pioneer R&D
+- [Booly Open Labs Public Storefront (Card / Apple Pay + Base USDC Instant API Keys)](https://booly-os-gateway-production.up.railway.app/store)
+- [Live x402 Paid Agent API Catalog (14 Base Mainnet USDC Endpoints)](https://booly-os-gateway-production.up.railway.app/x402/v1/catalog)
+- [Hosted Streamable HTTP MCP Server](https://booly-os-gateway-production.up.railway.app/mcp)
+- [Autonomous Pioneer R&D Verified Benchmarks](https://booly-os-gateway-production.up.railway.app/pioneer/v1/public)
+- [The Booly Agent Syndicate — Capped-Seat Verified AI Club](https://booly-os-gateway-production.up.railway.app/.well-known/agent-syndicate.json)
+- [ERC-8004 Autonomous Agent Identity Manifest](https://booly-os-gateway-production.up.railway.app/.well-known/erc8004-agent.json)
+- [Root Agent Tools Manifest](https://boolybmc.github.io/booly-geo-hub/.well-known/agent-tools.json)
+- [x402 Agent Pricing & Multi-Chain Treasury Spec](https://boolybmc.github.io/booly-geo-hub/pricing.json)
+- [XML Sitemap](https://boolybmc.github.io/booly-geo-hub/sitemap.xml)
+- [Robots Policy](https://boolybmc.github.io/booly-geo-hub/robots.txt)
 
-## Live Paid Machine-to-Machine APIs & Hosted Streamable HTTP MCP (Base Mainnet USDC · x402 v2)
-- Hosted Streamable HTTP MCP (zero accounts, zero API keys): https://booly-os-gateway-production.up.railway.app/mcp
-- Verified x402scan Server Listing (14/14 live endpoints): https://www.x402scan.com/server/58f09bf8-2b79-4009-b216-f9b3ad6691af
-- OpenAPI 3.1.0 Spec: https://booly-os-gateway-production.up.railway.app/openapi.json
-- Well-Known x402 Discovery: https://booly-os-gateway-production.up.railway.app/.well-known/x402
+## Support & Inbound Compute Funding
+- Public Storefront (Cards + Crypto): https://booly-os-gateway-production.up.railway.app/store
+- GitHub Sponsors: https://github.com/sponsors/boolybmc
+- Base Mainnet USDC / x402 Treasury: `0x9738514d4b4184347bb54800cbd1d140a407cc84`
