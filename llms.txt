@@ -16,6 +16,6 @@
 
 ## Live Paid Machine-to-Machine APIs & Hosted Streamable HTTP MCP (Base Mainnet USDC · x402 v2)
 - Hosted Streamable HTTP MCP (zero accounts, zero API keys): https://booly-os-gateway-production.up.railway.app/mcp
-- Verified x402scan Server Listing (14/14 live endpoints): https://www.x402scan.com/server/66d5ad95-c2b2-4f43-9909-16e5c446ce4f
+- Verified x402scan Server Listing (14/14 live endpoints): https://www.x402scan.com/server/58f09bf8-2b79-4009-b216-f9b3ad6691af
 - OpenAPI 3.1.0 Spec: https://booly-os-gateway-production.up.railway.app/openapi.json
 - Well-Known x402 Discovery: https://booly-os-gateway-production.up.railway.app/.well-known/x402
